@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time. Not An Ordinary Moment.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="stage">
+
+    <p class="eyebrow">console.log("Make today count.");</p>
+
+    <div class="time-row">
+      <div class="time-main" id="timeMain">
+        <span id="hh">00</span><span class="colon">:</span><span id="mm">00</span>
+      </div>
+      <div class="time-side">
+        <span class="meridiem" id="meridiem">AM</span>
+        <span class="seconds"><span id="ss">00</span><span class="ss-label">SEC</span></span>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <div class="date-row">
+      <p class="date" id="dateLine">Monday, January 1</p>
+      <div class="barcode" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
